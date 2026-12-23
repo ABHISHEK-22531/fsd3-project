@@ -1,5 +1,4 @@
-
-const API_URL = "https://student-backend-vat4.onrender.com/api/students";
+const API_URL = `${import.meta.env.VITE_API_BASE_URL}/students`;
 
 export const getStudents = async () => {
   const response = await fetch(API_URL);
